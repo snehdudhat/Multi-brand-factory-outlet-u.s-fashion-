@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+
+<title>U.S. Fashion | Future Wear</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="topbar">
+NEW DROP LIVE • FREE SHIPPING ABOVE ₹1999 • WHATSAPP CHECKOUT
+</div>
+
+<header class="navbar">
+
+<a class="logo" href="index.html">
+<span>U.S</span> FASHION
+</a>
+
+<nav>
+<a href="#shop">SHOP</a>
+<a href="#about">ABOUT</a>
+</nav>
+
+<div class="nav-actions">
+
+<button id="searchBtn">⌕</button>
+
+<button id="cartBtn">
+BAG
+<span id="cartCount">0</span>
+</button>
+
+</div>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="small-title">
+MULTI BRAND FACTORY OUTLET
+</div>
+
+<h1>
+WEAR<br>
+THE <span>FUTURE.</span>
+</h1>
+
+<p>
+Premium fashion. Factory prices.
+Designed for the next generation.
+</p>
+
+<a href="#shop" class="hero-btn">
+SHOP COLLECTION ↗
+</a>
+
+</div>
+
+<div class="hero-visual">
+
+<div class="circle one"></div>
+<div class="circle two"></div>
+
+<div class="future-card">
+
+<small>U.S / 2026</small>
+
+<strong>
+NEW<br>
+GENERATION
+</strong>
+
+<small>FUTURE WEAR</small>
+
+</div>
+
+</div>
+
+</section>
+
+
+<div class="ticker">
+PREMIUM QUALITY • FACTORY PRICE • LIMITED DROPS • FAST SHIPPING • WHATSAPP ORDER •
+</div>
+
+
+<section id="shop" class="shop">
+
+<div class="section-head">
+
+<div>
+
+<div class="small-title">
+SHOP / 2026
+</div>
+
+<h2>
+Latest Collection
+</h2>
+
+</div>
+
+<div id="categories"></div>
+
+</div>
+
+
+<div id="loading" class="loading">
+Loading products...
+</div>
+
+
+<div id="products" class="product-grid"></div>
+
+</section>
+
+
+<section id="about" class="about">
+
+<div>
+
+<div class="small-title">
+OUR WORLD
+</div>
+
+<h2>
+FACTORY PRICE.<br>
+FUTURE ATTITUDE.
+</h2>
+
+</div>
+
+<p>
+U.S. Fashion brings premium streetwear, essentials and statement
+pieces together in one futuristic shopping experience.
+</p>
+
+</section>
+
+
+<footer>
+
+<div class="logo">
+<span>U.S</span> FASHION
+</div>
+
+<div>
+© 2026 U.S. Fashion
+</div>
+
+<a href="admin.html">
+ADMIN
+</a>
+
+</footer>
+
+
+<!-- CART -->
+
+<div id="overlay"></div>
+
+<aside id="cartDrawer">
+
+<div class="drawer-head">
+
+<h2>Your Bag</h2>
+
+<button id="closeCart">
+×
+</button>
+
+</div>
+
+
+<div id="cartItems"></div>
+
+
+<div class="cart-bottom">
+
+<div class="total-row">
+
+<span>TOTAL</span>
+
+<strong id="cartTotal">
+₹0
+</strong>
+
+</div>
+
+<button id="checkoutBtn" class="checkout-btn">
+CHECKOUT ON WHATSAPP ↗
+</button>
+
+</div>
+
+</aside>
+
+
+<!-- CUSTOMER CHECKOUT -->
+
+<div id="checkoutModal" class="modal">
+
+<div class="modal-box">
+
+<button class="modal-close"
+id="closeCheckout">
+×
+</button>
+
+<h2>
+Customer Details
+</h2>
+
+<p>
+Enter your details before sending the order.
+</p>
+
+
+<input
+id="customerName"
+placeholder="Full Name">
+
+
+<input
+id="customerPhone"
+placeholder="Mobile Number"
+type="tel">
+
+
+<textarea
+id="customerAddress"
+placeholder="Full Address"></textarea>
+
+
+<button
+id="placeOrder"
+class="checkout-btn">
+
+PLACE ORDER ON WHATSAPP
+
+</button>
+
+</div>
+
+</div>
+
+
+<!-- SEARCH -->
+
+<div id="searchPanel">
+
+<button id="closeSearch">
+×
+</button>
+
+<div class="small-title">
+SEARCH
+</div>
+
+<input
+id="searchInput"
+placeholder="Search products...">
+
+</div>
+
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

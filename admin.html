@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+
+<title>U.S. Fashion Admin</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<a href="index.html" class="logo">
+<span>U.S</span> FASHION
+</a>
+
+<div>
+
+<a href="index.html">
+STORE
+</a>
+
+<button id="logoutBtn"
+class="logout">
+LOGOUT
+</button>
+
+</div>
+
+</header>
+
+
+<!-- LOGIN -->
+
+<section id="loginScreen"
+class="admin-login">
+
+<div class="login-box">
+
+<div class="small-title">
+PRIVATE ACCESS
+</div>
+
+<h1>
+ADMIN LOGIN
+</h1>
+
+<input
+id="email"
+type="email"
+placeholder="Admin Email">
+
+<input
+id="password"
+type="password"
+placeholder="Password">
+
+<button
+id="loginBtn"
+class="checkout-btn">
+
+LOGIN
+
+</button>
+
+<p id="loginError"></p>
+
+</div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+
+<main
+id="dashboard"
+class="dashboard hidden">
+
+
+<div class="dashboard-header">
+
+<div>
+
+<div class="small-title">
+CONTROL CENTER
+</div>
+
+<h1>
+STORE ADMIN
+</h1>
+
+<p>
+Manage your products and orders.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div class="stat">
+
+<small>PRODUCTS</small>
+
+<strong id="totalProducts">
+0
+</strong>
+
+</div>
+
+<div class="stat">
+
+<small>ORDERS</small>
+
+<strong id="totalOrders">
+0
+</strong>
+
+</div>
+
+<div class="stat">
+
+<small>SALES</small>
+
+<strong id="totalSales">
+₹0
+</strong>
+
+</div>
+
+<div class="stat">
+
+<small>PENDING</small>
+
+<strong id="pendingOrders">
+0
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- WHATSAPP -->
+
+<section class="admin-card">
+
+<div class="card-title">
+
+<div>
+
+<div class="small-title">
+CHECKOUT SETTINGS
+</div>
+
+<h2>
+WhatsApp Number
+</h2>
+
+</div>
+
+</div>
+
+
+<div class="input-row">
+
+<input
+id="whatsappNumber"
+placeholder="919876543210">
+
+<button
+id="saveWhatsapp"
+class="checkout-btn">
+
+SAVE
+
+</button>
+
+</div>
+
+<p>
+Use country code. Example:
+919876543210
+</p>
+
+</section>
+
+
+<!-- ADD PRODUCT -->
+
+<section class="admin-card">
+
+<div class="card-title">
+
+<div>
+
+<div class="small-title">
+CATALOG
+</div>
+
+<h2>
+Add Product
+</h2>
+
+</div>
+
+</div>
+
+
+<form id="productForm">
+
+
+<input
+id="productName"
+placeholder="Product Name"
+required>
+
+
+<div class="two-input">
+
+<input
+id="productPrice"
+type="number"
+placeholder="Price"
+required>
+
+<input
+id="productSalePrice"
+type="number"
+placeholder="Sale Price">
+
+</div>
+
+
+<div class="two-input">
+
+<select id="productCategory">
+
+<option>T-Shirts</option>
+<option>Shirts</option>
+<option>Bottomwear</option>
+<option>Hoodies</option>
+<option>Jackets</option>
+<option>Accessories</option>
+
+</select>
+
+
+<input
+id="productStock"
+type="number"
+placeholder="Stock"
+required>
+
+</div>
+
+
+<input
+id="productSizes"
+placeholder="Sizes e.g. S,M,L,XL">
+
+
+<input
+id="productColors"
+placeholder="Colors e.g. Black,White">
+
+
+<textarea
+id="productDescription"
+placeholder="Product Description"></textarea>
+
+
+<label class="upload-box">
+
+<span>
+📸 Upload Product Image
+</span>
+
+<input
+id="productImage"
+type="file"
+accept="image/*"
+required>
+
+</label>
+
+
+<img
+id="imagePreview"
+class="image-preview">
+
+
+<button
+type="submit"
+class="checkout-btn">
+
+UPLOAD & ADD PRODUCT
+
+</button>
+
+
+<div id="uploadStatus"></div>
+
+</form>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="admin-card">
+
+<div class="card-title">
+
+<div>
+
+<div class="small-title">
+INVENTORY
+</div>
+
+<h2>
+Products
+</h2>
+
+</div>
+
+</div>
+
+
+<div
+id="adminProducts"
+class="admin-products">
+
+Loading...
+
+</div>
+
+</section>
+
+
+<!-- ORDERS -->
+
+<section class="admin-card">
+
+<div class="card-title">
+
+<div>
+
+<div class="small-title">
+CUSTOMER ORDERS
+</div>
+
+<h2>
+Orders
+</h2>
+
+</div>
+
+</div>
+
+
+<div
+id="adminOrders">
+
+Loading...
+
+</div>
+
+</section>
+
+
+</main>
+
+
+<script type="module"
+src="admin.js"></script>
+
+</body>
+</html>
